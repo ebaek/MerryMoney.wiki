@@ -26,7 +26,7 @@
 |       ceo      |   string  |          not null         |
 |    employees   |  integer  |          not null         |
 |   market_cap   |   float   |          not null         |
-|    pe_ratio    |   float   |          not null         |
+|    pe_ratio    |   float   |                           |
 | dividend_yield |   float   |          not null         |
 |  fiftytwo_high |   float   |            not null       |
 |  fiftytwo_low  |   float   |            not null       |
