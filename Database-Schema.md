@@ -28,6 +28,9 @@
 |   market_cap   |   float   |          not null         |
 |    pe_ratio    |   float   |          not null         |
 | dividend_yield |   float   |          not null         |
+|  fiftytwo_high |   float   |            not null       |
+|  fiftytwo_low  |   float   |            not null       |
+|     avg_vol    |   float   |            not null       |
 |   created_at   |  datetime |          not null         |
 |   updated_at   |  datetime |          not null         |
 
@@ -67,10 +70,9 @@
 |   company_id   |  integer  | not null, indexed, foreign key |
 |      date      |    date   |            not null            |
 | purchase_price |   float   |            not null            |
-|  fiftytwo_high |   float   |            not null            |
-|  fiftytwo_low  |   float   |            not null            |
-|     avg_vol    |   float   |            not null            |
 |   created_at   |  datetime |            not null            |
 |   updated_at   |  datetime |            not null            |
 
 * position belongs to a portfolio
+* position belongs to a user
+* position belongs to a company
