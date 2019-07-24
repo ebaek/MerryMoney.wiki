@@ -14,6 +14,8 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* user has many watchlists
+* user has one portfolio
 
 ## COMPANIES
 |   Column Name  | Data Type |          Details          |
@@ -31,10 +33,44 @@
 
 * company belongs to a portfolio
 * company has many watchers (users)
-* company has many transactions
+* company has many positions
 
 ## WATCHLISTS
+| column name | data type |                 details                |
+|:-----------:|:---------:|:--------------------------------------:|
+|      id     |  integer  |          not null, primary key         |
+|  company_id |  integer  | not null, indexed, foreign key, unique |
+|  watcher_id |  integer  | not null, indexed, foreign key, unique |
+|  created_at |  datetime |                not null                |
+|  updated_at |  datetime |                not null                |
+
+* company belongs to a watcher (user)
+* watchlist has many companies
 
 ## PORTFOLIOS
+| column name | data type |             details            |
+|:-----------:|:---------:|:------------------------------:|
+|      id     |  integer  |      not null, primary key     |
+|   user_id   |  integer  | not null, indexed, foreign key |
+|  created_at |  datetime |            not null            |
+|  updated_at |  datetime |            not null            |
+
+* portfolio belongs to a user
+* portfolio has many companies
+* portfolio has many positions
 
 ## POSITIONS
+|   column name  | data type |             details            |
+|:--------------:|:---------:|:------------------------------:|
+|       id       |  integer  |      not null, primary key     |
+|     user_id    |  integer  | not null, indexed, foreign key |
+|   company_id   |  integer  | not null, indexed, foreign key |
+|      date      |    date   |            not null            |
+| purchase_price |   float   |            not null            |
+|  fiftytwo_high |   float   |            not null            |
+|  fiftytwo_low  |   float   |            not null            |
+|     avg_vol    |   float   |            not null            |
+|   created_at   |  datetime |            not null            |
+|   updated_at   |  datetime |            not null            |
+
+* position belongs to a portfolio
