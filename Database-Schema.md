@@ -24,7 +24,6 @@
 |  company_name  |   string  |     not null, indexed     |
 |     ticker     |   string  | not null, indexed, unique |
 |       ceo      |   string  |          not null         |
-|    employees   |  integer  |          not null         |
 |   market_cap   |   float   |          not null         |
 |    pe_ratio    |   float   |                           |
 | dividend_yield |   float   |          not null         |
