@@ -24,6 +24,19 @@
 |  PATCH  |  EDIT  | /api/companies/:id | edit a company's information |
 
 ### WATCHLISTS
+| Request |  Action |                    Route                   |                Info                |
+|:-------:|:-------:|:------------------------------------------:|:----------------------------------:|
+|   GET   |   INDEX  |          /api/watchlists          |      returns user's watchlists     |
+|   GET   |   SHOW  |        /api/watchlists/:id        | return a user's specific watchlist |
+|   POST  |  CREATE |          /api/watchlists          |         create a watchlist         |
+|  DELETE | DESTROY |       /api/watchlists/:id       |         delete a watchlist         |
+
+### TRANSACTIONS
+| Request | Action |         Route         |                 Info                 |
+|:-------:|:------:|:---------------------:|:------------------------------------:|
+|   GET   |  SHOW  | /api/transactions/:id | return a user's specific transaction |
+|   GET   |  INDEX |   /api/transactions   |  return all of a user's transactions |
+|   POST  | CREATE |   /api/transactions   |         create a transaction         |
 
 
 
