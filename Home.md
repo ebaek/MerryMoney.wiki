@@ -1,1 +1,1 @@
-Welcome to the Merry Money wiki!
+Welcome to the MerryMoney wiki!
