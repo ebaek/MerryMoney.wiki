@@ -1,4 +1,4 @@
-> Based on trading platform Robinhood, littlejohn is a single page application that enables users to follow market trends, construct a portfolio based on real-time data, and engage in market transactions in a simulated market.
+> Based on trading platform Robinhood, Merry Money is a single page application that enables users to follow market trends, construct a portfolio based on real-time data, and engage in market transactions in a simulated market.
 
 ### 1. Hosting on Heroku (7/29/19)
 
