@@ -1,1 +1,1 @@
-Welcome to the littlejohn wiki!
+Welcome to the Merry Money wiki!
