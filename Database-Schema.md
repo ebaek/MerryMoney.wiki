@@ -53,7 +53,7 @@
 |:-----------:|:---------:|:--------------------------------------:|
 |      id     |  integer  |          not null, primary key         |
 |watchlist_id |  integer  | not null, indexed, foreign key, unique |
-|  company_id |  datetime | not null, indexed, foreign key, unique |
+|  company_id |  integer  | not null, indexed, foreign key, unique |
 
 
 ## PORTFOLIOS
@@ -67,6 +67,13 @@
 * portfolio belongs to a user
 * portfolio has many companies
 * portfolio has many positions
+
+## WATCHLISTS & PORTFOLIOS JOINS TABLE
+| column name | data type |                 details                |
+|:-----------:|:---------:|:--------------------------------------:|
+|      id     |  integer  |          not null, primary key         |
+|watchlist_id |  integer  | not null, indexed, foreign key, unique |
+|portfolio_id | integer   | not null, indexed, foreign key, unique |
 
 ## POSITIONS
 |   column name  | data type |             details            |
