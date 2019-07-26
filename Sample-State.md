@@ -8,7 +8,8 @@
         first_name: "Rob",
         last_name: "Hood",
         email: "robhood@gmail.com",
-        watchListIds: [11, 83, 90],
+        watched_company_ids: [11, 83, 90],
+        portfolio_value: 3456.52, 
       },
       37: {
         id: 37,
@@ -16,7 +17,8 @@
         first_name: "Bob",
         last_name: "Kim",
         email: "bobkim465@gmail.com",
-        watchListIds: [3, 13, 100, 188],
+        watched_company_ids: [3, 13, 100, 188],
+        portfolio_value: 32.13, 
       },
       10: {
         id: 10,
@@ -24,7 +26,8 @@
         first_name: "Matt",
         last_name: "Damon",
         email: "financeguy333@yahoo.com",
-        watchListIds: [2, 4],
+        watched_company_ids: [2, 4],
+        portfolio_value: 50003.30, 
       },
     },
     companies: {
@@ -62,13 +65,15 @@
         companyId: 11,
         date: "05-15-12",
         purchase_price: 33.15,
+        buy: true,
       },
       14: {
         id: 14,
         user_id: 12,
         companyId: 15,
         date: "02-5-18",
-       purchase_price: 88.35,
+        purchase_price: 88.35,
+        buy: false,
       },
       17: {
         id: 17,
@@ -76,6 +81,7 @@
         companyId: 343,
         date: "07-15-19",
         purchase_price: 20.23,
+        buy: true,
       },
     },
 
@@ -87,7 +93,7 @@
     login: [
       "Incorrect username/password combination"
     ],
-    positionForm: [
+    transactionForm: [
       "Insufficient amount of money"
     ],
   },
