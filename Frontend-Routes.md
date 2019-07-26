@@ -27,7 +27,7 @@
 * Components: graph, graph_container, graph_nav, stock_index, stock_index container, watch_list, watch_list_item, watch_list_container, news, news_list, news_list_container
 
 ### Account page
-* /:ticker
+* /account
 * Displays watchlists
 * Display portfolio value 
 * Components: portfolio_value, portfolio_value_container
