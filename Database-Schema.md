@@ -32,18 +32,12 @@
 |:-----------:|:---------:|:--------------------------------------:|
 |      id     |  integer  |          not null, primary key         |
 |  watcher_id |  integer  | not null, indexed, foreign key, unique |
+|  company_id |  integer  | not null, indexed, foreign key, unique |
 |  created_at |  datetime |                not null                |
 |  updated_at |  datetime |                not null                |
 
 * company belongs to a watcher (user)
 * watchlist has many companies
-
-## WATCHLISTS & COMPANIES JOINS TABLE
-| column name | data type |                 details                |
-|:-----------:|:---------:|:--------------------------------------:|
-|      id     |  integer  |          not null, primary key         |
-|watchlist_id |  integer  | not null, indexed, foreign key, unique |
-|  company_id |  integer  | not null, indexed, foreign key, unique |
 
 ## TRANSACTIONS
 |   column name  | data type |             details            |
