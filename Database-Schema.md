@@ -14,7 +14,8 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* user has many watchlists
+* user has many watchlists and companies through watchlists
+* user has many transactions
 
 ## COMPANIES
 |   Column Name  | Data Type |          Details          |
@@ -24,7 +25,7 @@
 |   created_at   |  datetime |          not null         |
 |   updated_at   |  datetime |          not null         |
 
-* company has many watchers (users)
+* company has many many watchlists and watchers (users) through watchlists
 * company has many transactions
 
 ## WATCHLISTS
@@ -35,9 +36,6 @@
 |  company_id |  integer  | not null, indexed, foreign key, unique |
 |  created_at |  datetime |                not null                |
 |  updated_at |  datetime |                not null                |
-
-* company belongs to a watcher (user)
-* watchlist has many companies
 
 ## TRANSACTIONS
 |   column name  | data type |             details            |
@@ -51,5 +49,5 @@
 |   created_at   |  datetime |            not null            |
 |   updated_at   |  datetime |            not null            |
 
-* position belongs to a user
-* position belongs to a company
+* transaction belongs to a user
+* transaction belongs to a company
