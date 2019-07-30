@@ -22,7 +22,7 @@
 |   GET   |  SHOW  | /api/companies/:id |  return company information  |
 |  PATCH  |  EDIT  | /api/companies/:id | edit a company's information |
 
-### WATCHLISTS
+### WATCHLISTS (WATCHLIST ITEMS)
 | Request |  Action |                    Route                   |                Info                |
 |:-------:|:-------:|:------------------------------------------:|:----------------------------------:|
 |   GET   |   INDEX  |          /api/watchlists          |      returns user's watchlists     |
