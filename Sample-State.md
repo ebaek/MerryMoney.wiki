@@ -40,23 +40,6 @@
         ticker: "TSLA",
       },
     },
-    watchlists: {
-      42: {
-        id: 42,
-        companyIds: [11, 15, 18],
-        watcherId: 12,
-      },
-      84: {
-        id: 84,
-        companyIds: [343],
-        watcherId: 12,
-      },
-      47: {
-        id: 47,
-        companyIds: [343, 11],
-        watcherId: 37,
-      },
-    },
 
     transactions: {
       12: {
