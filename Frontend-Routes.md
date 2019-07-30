@@ -11,8 +11,14 @@
 ### Home Page
 * /
 * Splash
+#### Home Page for Logged Out Users
 * Log in and sign up options
 * Component: home_component
+#### Home Page for Logged In Users
+* Exhibits portfolio performance through a graph
+* Sidebar with stock indices
+* Displays news articles relevant to portfolio
+* Components: graph, graph_container, graph_nav, stock_index, stock_index container, watch_list, watch_list_item, watch_list_container, news, news_list, news_list_container
 
 ### Login Page
 * /login
@@ -21,10 +27,7 @@
 
 ### User page
 * /users/:userId
-* Exhibits portfolio performance through a graph
-* Sidebar with stock indices
-* Displays news articles relevant to portfolio
-* Components: graph, graph_container, graph_nav, stock_index, stock_index container, watch_list, watch_list_item, watch_list_container, news, news_list, news_list_container
+
 
 ### Account page
 * /account
