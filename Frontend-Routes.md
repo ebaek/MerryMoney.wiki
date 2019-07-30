@@ -25,10 +25,6 @@
 * Log in form
 * Components: log_in, log_in_container
 
-### User page
-* /users/:userId
-
-
 ### Account page
 * /account
 * Displays watchlists
