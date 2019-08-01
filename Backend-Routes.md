@@ -20,7 +20,6 @@
 | Request | Action |        Route       |             Info             |
 |:-------:|:------:|:------------------:|:----------------------------:|
 |   GET   |  SHOW  | /api/companies/:id |  return company information  |
-|  PATCH  |  EDIT  | /api/companies/:id | edit a company's information |
 
 ### WATCHLISTS (WATCHLIST ITEMS)
 | Request |  Action |                    Route                   |                Info                |
