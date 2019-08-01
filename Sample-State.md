@@ -31,11 +31,11 @@
       },
     },
     companies: {
-      11: {
+      "SNAP": {
         id: 11,
         ticker: "SNAP",
       },
-      343: {
+      "TSLA": {
         id: 343,
         ticker: "TSLA",
       },
