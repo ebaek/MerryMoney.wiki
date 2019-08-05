@@ -45,6 +45,7 @@
 |   company_id   |  integer  | not null, indexed, foreign key |
 |      date      |    date   |            not null            |
 | purchase_price |   float   |            not null            |
+|   quantity          |  integer  |            not null            |
 |   buy          |  boolean  |            not null            |
 |   created_at   |  datetime |            not null            |
 |   updated_at   |  datetime |            not null            |
