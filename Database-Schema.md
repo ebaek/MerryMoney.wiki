@@ -33,7 +33,7 @@
 | column name | data type |                 details                |
 |:-----------:|:---------:|:--------------------------------------:|
 |      id     |  integer  |          not null, primary key         |
-|  watcher_id |  integer  | not null, indexed, foreign key, unique |
+|  user_id    |  integer  | not null, indexed, foreign key, unique |
 |  company_id |  integer  | not null, indexed, foreign key, unique |
 |  created_at |  datetime |                not null                |
 |  updated_at |  datetime |                not null                |
